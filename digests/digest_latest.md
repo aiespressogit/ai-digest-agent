@@ -1,4 +1,4 @@
-# AI digest — 2027-01-01
+# AI digest — 2027-01-02
 
 Rolling 7-day window. Generated automatically.
 
